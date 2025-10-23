@@ -1,0 +1,7 @@
+ML/dataset/*
+ML/scalers/*
+ML/models/*
+ML/tuner-logs
+analysis
+*.log
+*.csv
